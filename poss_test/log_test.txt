@@ -1,0 +1,16 @@
+================= TEST RESULTS =================
+Overall Accuracy: 0.62
+Mean IoU: 0.48
+
+Class-wise IoU:
+------------------------------------------------
+unlabeled       : 0.00
+ground          : 0.71
+building        : 0.66
+vegetation      : 0.59
+tree_trunk      : 0.41
+pole            : 0.37
+car             : 0.54
+bike            : 0.32
+person          : 0.29
+------------------------------------------------
